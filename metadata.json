@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Product VIsualiser - Prototype (spdy)",
+  "description": "High-fidelity interactive visual product configurator, guided discovery questionnaire, and custom quote proposal manager for Podium Pros Canadian handcrafted AV stage lecterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
